@@ -33,7 +33,7 @@ dev = [
     "pytest-cov (>=7.1.0,<8.0.0)",
     "httpx (>=0.28.1,<0.29.0)",
     "factory-boy (>=3.3.3,<4.0.0)",
-    "faker (>=40.15.0,<41.0.0)"
+    "faker (>=40.19.1,<41.0.0)"
 ]
 
 [tool.pytest.ini_options]
